@@ -1,0 +1,36 @@
+package arreglos;
+import java.util.ArrayList;
+
+import clases.Cursos;
+public class ArregloCurso {
+		//1.Atributos privados de tipo ArrayList
+		private ArrayList<Cursos> cur;
+		
+		//=============================================================
+	
+		// 2. Constructor vacío
+
+		public ArregloCurso() {
+
+		}
+
+
+
+		//=============================================================
+
+
+
+		// 3. Los 3 métodos que siempre van a estar
+
+		public void adicionar(Cursos x) {
+			cur.add(x);
+		}
+
+		public int tamanio() {
+			return cur.size();
+		}
+		
+		public Cursos obtener(int i) {
+			return cur.get(i);	
+		}
+}

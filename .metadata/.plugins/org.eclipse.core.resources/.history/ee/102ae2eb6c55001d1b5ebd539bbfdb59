@@ -1,0 +1,33 @@
+package arreglos;
+import java.util.ArrayList;
+
+import clases.Matricula;
+public class ArregloMatricula {
+	//1.Atributos privados de tipo ArrayList
+	private ArrayList<Matricula> matri;
+	
+	//=============================================================
+	
+	// 2. Constructor vacío
+
+	public ArregloMatricula() {
+		
+	}
+
+	//=============================================================
+
+	// 3. Los 3 métodos que siempre van a estar
+
+	public void adicionar(Matricula x) {
+		matri.add(x);
+	}
+
+	public int tamanio() {
+		return matri.size();
+	}
+	
+	public Matricula obtener(int i) {
+		return matri.get(i);	
+	}
+}
+

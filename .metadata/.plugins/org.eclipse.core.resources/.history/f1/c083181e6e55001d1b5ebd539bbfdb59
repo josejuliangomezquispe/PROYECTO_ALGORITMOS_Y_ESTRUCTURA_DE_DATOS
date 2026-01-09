@@ -1,0 +1,101 @@
+package gui;
+
+import java.awt.BorderLayout;
+import java.awt.EventQueue;
+
+import javax.swing.JFrame;
+import javax.swing.JPanel;
+import javax.swing.border.EmptyBorder;
+import javax.swing.JLabel;
+import javax.swing.JOptionPane;
+import javax.swing.JTextField;
+import javax.swing.JPasswordField;
+import javax.swing.JButton;
+import java.awt.Font;
+import java.awt.event.ActionListener;
+import java.awt.event.ActionEvent;
+
+public class Ingresar extends JFrame {
+
+	private JPanel contentPane;
+	private JTextField txtUsuario;
+	private JPasswordField jpassClave;
+	private JButton btnIngresar;
+
+	/**
+	 * Launch the application.
+	 */
+	public static void main(String[] args) {
+		EventQueue.invokeLater(new Runnable() {
+			public void run() {
+				try {
+					Ingresar frame = new Ingresar();
+					frame.setVisible(true);
+				} catch (Exception e) {
+					e.printStackTrace();
+				}
+			}
+		});
+	}
+
+	/**
+	 * Create the frame.
+	 */
+	public Ingresar() {
+		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+		setBounds(100, 100, 405, 222);
+		contentPane = new JPanel();
+		contentPane.setBorder(new EmptyBorder(5, 5, 5, 5));
+		setContentPane(contentPane);
+		contentPane.setLayout(null);
+		
+		JLabel lblNewLabel = new JLabel("LOGIN");
+		lblNewLabel.setFont(new Font("Sitka Text", Font.BOLD, 16));
+		lblNewLabel.setBounds(163, 23, 62, 29);
+		contentPane.add(lblNewLabel);
+		
+		JLabel lblNewLabel_1 = new JLabel("NOMBRE :");
+		lblNewLabel_1.setFont(new Font("Sitka Text", Font.BOLD, 14));
+		lblNewLabel_1.setBounds(28, 78, 71, 18);
+		contentPane.add(lblNewLabel_1);
+		
+		JLabel lblNewLabel_2 = new JLabel("CONTRASE\u00D1A :");
+		lblNewLabel_2.setFont(new Font("Sitka Text", Font.BOLD, 14));
+		lblNewLabel_2.setBounds(10, 124, 104, 18);
+		contentPane.add(lblNewLabel_2);
+		
+		txtUsuario = new JTextField();
+		txtUsuario.setBounds(144, 75, 115, 20);
+		contentPane.add(txtUsuario);
+		txtUsuario.setColumns(10);
+		
+		jpassClave = new JPasswordField();
+		jpassClave.setBounds(143, 121, 116, 20);
+		contentPane.add(jpassClave);
+		
+		btnIngresar = new JButton("Ingresar");
+		btnIngresar.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				
+				char[] clave = jpassClave.getPassword();
+				String claveFinal = new String(clave);
+				
+				if(txtUsuario.getText().equals("Mariano") && claveFinal.equals("010010")) {
+					dispose();
+					JOptionPane.showMessageDialog(null,"Bienvenido al Sistema", "INGRESASTE",
+							JOptionPane.INFORMATION_MESSAGE);
+					MenuPrincipal mn = new MenuPrincipal();
+					mn.setVisible(true);
+				}else {
+					JOptionPane.showMessageDialog(null, "Usuario o Contraseña incorrectos", "Error",
+							JOptionPane.ERROR_MESSAGE);
+					txtUsuario.setText("");
+					jpassClave.setText("");
+					txtUsuario.requestFocus();
+				}
+			}
+		});
+		btnIngresar.setBounds(290, 74, 89, 23);
+		contentPane.add(btnIngresar);
+	}
+}

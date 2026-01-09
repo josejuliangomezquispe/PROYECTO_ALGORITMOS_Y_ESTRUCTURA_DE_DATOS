@@ -1,0 +1,56 @@
+package arreglos;
+import java.util.ArrayList;
+
+import clases.Cursos;
+public class ArregloCurso {
+		//1.Atributos privados de tipo ArrayList
+		private ArrayList<Cursos> cur;
+		
+		//=============================================================
+	
+		// 2. Constructor vacío
+		public ArregloCurso() {
+			cur = new ArrayList<Cursos>();
+		}
+
+		//=============================================================
+
+		// 3. Los 3 métodos que siempre van a estar
+
+		public void adicionar(Cursos x) {
+			cur.add(x);
+		}
+
+		public int tamanio() {
+			return cur.size();
+		}
+		
+		public Cursos obtener(int i) {
+			return cur.get(i);	
+		}
+		
+		// ====================Copiar Métodos de la Semana 11 ===================
+
+		public Cursos buscar(int codigo) {
+			Cursos x;
+			for (int i = 0; i < tamanio(); i++) {
+				x = obtener(i);
+				if (x.getCodigoCurso() == codigo)
+					return x;
+			}
+			return null;
+		}
+		public void eliminar(Cursos x) {
+			cur.remove(x);
+		}
+
+		public int codigoCorrelativo() {
+			if (tamanio() == 0)
+				return 3001;
+			else
+				return obtener(tamanio() - 1).getCodigoCurso() + 1;
+		}
+		
+		// ================== Faltaría para cargar y guardar los datos =================== //
+
+}

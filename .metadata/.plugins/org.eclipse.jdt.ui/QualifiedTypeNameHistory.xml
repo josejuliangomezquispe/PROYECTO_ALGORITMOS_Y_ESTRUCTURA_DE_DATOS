@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="javax.swing.JDialog"/>
+    <fullyQualifiedTypeName name="java.awt.event.ActionListener"/>
+    <fullyQualifiedTypeName name="javax.swing.JButton"/>
+    <fullyQualifiedTypeName name="java.awt.Frame"/>
+    <fullyQualifiedTypeName name="javax.swing.table.DefaultTableModel"/>
+    <fullyQualifiedTypeName name="lib.Formato"/>
+    <fullyQualifiedTypeName name="java.util.ArrayList"/>
+    <fullyQualifiedTypeName name="gui.DlgAsignaciones"/>
+    <fullyQualifiedTypeName name="java.awt.event.ActionEvent"/>
+    <fullyQualifiedTypeName name="clases.Alumno"/>
+    <fullyQualifiedTypeName name="javax.swing.JOptionPane"/>
+    <fullyQualifiedTypeName name="java.awt.Font"/>
+    <fullyQualifiedTypeName name="java.awt.event.KeyEvent"/>
+    <fullyQualifiedTypeName name="java.awt.event.KeyAdapter"/>
+    <fullyQualifiedTypeName name="clases.Retiro"/>
+    <fullyQualifiedTypeName name="clases.Asignacion"/>
+    <fullyQualifiedTypeName name="arreglos.ArregloAsignaciones"/>
+    <fullyQualifiedTypeName name="clases.Docente"/>
+    <fullyQualifiedTypeName name="arreglos.ArregloAlumno"/>
+    <fullyQualifiedTypeName name="clases.Matricula"/>
+    <fullyQualifiedTypeName name="clases.Cursos"/>
+    <fullyQualifiedTypeName name="arreglos.ArregloDocente"/>
+    <fullyQualifiedTypeName name="arreglos.ArregloMatricula"/>
+    <fullyQualifiedTypeName name="arreglos.ArregloCurso"/>
+    <fullyQualifiedTypeName name="arreglos.ArregloRetiro"/>
+</qualifiedTypeNameHistroy>

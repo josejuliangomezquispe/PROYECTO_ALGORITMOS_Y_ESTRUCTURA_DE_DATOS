@@ -1,0 +1,32 @@
+package arreglos;
+import java.util.ArrayList;
+
+import clases.Alumno;
+public class ArregloAlumno {
+		//1.Atributos privados de tipo ArrayList
+		private ArrayList<Alumno> alu;
+		
+		//=============================================================
+
+		// 2. Constructor vacío
+
+		public ArregloAlumno() {
+
+		}
+
+		//=============================================================
+
+		// 3. Los 3 métodos que siempre van a estar
+
+		public void adicionar(Alumno x) {
+			alu.add(x);
+		}
+
+		public int tamanio() {
+			return alu.size();
+		}
+
+		public Alumno obtener(int i) {
+			return alu.get(i);	
+		}
+}

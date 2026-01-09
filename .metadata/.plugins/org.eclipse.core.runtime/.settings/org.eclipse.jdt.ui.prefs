@@ -1,0 +1,9 @@
+content_assist_disabled_computers=org.eclipse.jdt.ui.javaNoTypeProposalCategory\u0000org.eclipse.jdt.ui.javaTypeProposalCategory\u0000org.eclipse.jdt.ui.textProposalCategory\u0000
+content_assist_lru_history=<?xml version\="1.0" encoding\="UTF-8" standalone\="no"?><history maxLHS\="100" maxRHS\="10"><lhs name\="java.awt.event.ActionListener"><rhs name\="gui.DlgAsignaciones"/></lhs><lhs name\="java.util.EventListener"><rhs name\="gui.DlgAsignaciones"/></lhs><lhs name\="javax.swing.JDialog"><rhs name\="gui.DlgAsignaciones"/></lhs><lhs name\="javax.swing.WindowConstants"><rhs name\="gui.DlgAsignaciones"/></lhs><lhs name\="javax.accessibility.Accessible"><rhs name\="gui.DlgAsignaciones"/></lhs><lhs name\="javax.swing.RootPaneContainer"><rhs name\="gui.DlgAsignaciones"/></lhs><lhs name\="javax.swing.TransferHandler$HasGetTransferHandler"><rhs name\="gui.DlgAsignaciones"/></lhs><lhs name\="java.awt.Dialog"><rhs name\="gui.DlgAsignaciones"/></lhs><lhs name\="java.awt.Window"><rhs name\="gui.DlgAsignaciones"/></lhs><lhs name\="java.awt.Container"><rhs name\="gui.DlgAsignaciones"/></lhs><lhs name\="java.awt.Component"><rhs name\="gui.DlgAsignaciones"/></lhs><lhs name\="java.awt.image.ImageObserver"><rhs name\="gui.DlgAsignaciones"/></lhs><lhs name\="java.awt.MenuContainer"><rhs name\="gui.DlgAsignaciones"/></lhs><lhs name\="gui.DlgAsignaciones"><rhs name\="gui.DlgAsignaciones"/></lhs><lhs name\="arreglos.ArregloAsignaciones"><rhs name\="arreglos.ArregloAsignaciones"/></lhs><lhs name\="arreglos.ArregloDocente"><rhs name\="arreglos.ArregloDocente"/></lhs></history>
+content_assist_number_of_computers=13
+eclipse.preferences.version=1
+org.eclipse.jdt.ui.formatterprofiles.version=22
+spelling_locale_initialized=true
+typefilter_migrated_2=true
+useAnnotationsPrefPage=true
+useQuickDiffPrefPage=true
